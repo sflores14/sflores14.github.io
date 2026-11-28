@@ -19,7 +19,7 @@
     const user = "sflores4";
     const domain = "umd.edu";
     const addr = `${user}@${domain}`;
-    emailLink.textContent = addr;
+    emailLink.textContent = `${user} [at] ${domain}`;
     emailLink.href = `mailto:${addr}`;
   }
 
