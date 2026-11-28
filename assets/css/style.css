@@ -1,11 +1,11 @@
 :root {
   color-scheme: light;
-  --umd-red: #e21833;
+  --umd-red: #b91f2e;
   --umd-navy: #1f2a44;
   --umd-red-dark: #16233b;
-  --umd-gold: #ffd200;
-  --umd-sand: #f5efe6;
-  --umd-gray: #7a7d85;
+  --umd-gold: #cba647;
+  --umd-sand: #f4f1ec;
+  --umd-gray: #637087;
 
   --bg: #ffffff;
   --bg-muted: var(--umd-sand);
@@ -14,7 +14,7 @@
   --text-muted: #4b5563;
 
   --radius: 14px;
-  --shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  --shadow: 0 4px 16px rgba(31, 42, 68, 0.055);
   --max: 1200px;
   --header-offset: 110px;
 }
@@ -25,7 +25,9 @@
 
 body {
   margin: 0;
-  font-family: "Open Sans", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  font-family: "Libertinus Serif", Georgia, "Times New Roman", serif;
+  font-size: 1.125rem;
+  line-height: 1.6;
   color: var(--text);
   background: var(--bg);
 }
@@ -49,8 +51,9 @@ html {
   left: 0;
   right: 0;
   z-index: 50;
-  background: #f1f2f4;
-  border-bottom: 4px solid var(--umd-red);
+  background: var(--umd-navy);
+  border-bottom: 3px solid var(--umd-gold);
+  box-shadow: 0 2px 10px rgba(31, 42, 68, 0.12);
 }
 
 .nav {
@@ -65,9 +68,9 @@ html {
 
 .logo {
   font-family: "Montserrat", sans-serif;
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: 0.2px;
-  color: var(--umd-navy);
+  color: #ffffff;
   text-decoration: none;
   font-size: 1.05rem;
 }
@@ -80,18 +83,18 @@ html {
 }
 
 .nav-links a {
-  color: var(--umd-navy);
+  color: #ffffff;
   text-decoration: none;
-  font-weight: 700;
-  font-family: "Montserrat", sans-serif;
-  font-size: 0.95rem;
+  font-weight: 400;
+  font-family: "Libertinus Serif", Georgia, serif;
+  font-size: 1rem;
   opacity: 0.95;
 }
 
 .nav-links a:hover {
   opacity: 1;
   text-decoration: underline;
-  text-decoration-color: var(--umd-red);
+  text-decoration-color: var(--umd-gold);
   text-underline-offset: 6px;
 }
 
@@ -123,7 +126,7 @@ section {
   max-width: 100%;
   border-radius: var(--radius);
   box-shadow: var(--shadow);
-  border: 3px solid rgba(31, 42, 68, 0.65);
+  border: 1px solid rgba(31, 42, 68, 0.25);
 }
 
 .global-visual {
@@ -142,7 +145,6 @@ section {
 main,
 .hero-content,
 .hero-media,
-.site-header,
 .site-footer {
   position: relative;
   z-index: 1;
@@ -166,13 +168,15 @@ h3 {
 }
 
 h1 {
-  font-size: 2.25rem;
+  font-size: clamp(2rem, 3.4vw, 2.65rem);
+  font-weight: 600;
+  letter-spacing: -0.035em;
   line-height: 1.15;
 }
 
 .hero-summary {
-  font-size: 1.03rem;
-  line-height: 1.65;
+  font-size: 1.18rem;
+  line-height: 1.55;
   margin: 0 0 1.1rem 0;
 }
 
@@ -186,9 +190,9 @@ h1 {
 .button {
   display: inline-block;
   padding: 0.8rem 1.05rem;
-  border-radius: 999px;
+  border-radius: 7px;
   text-decoration: none;
-  font-weight: 800;
+  font-weight: 600;
   font-family: "Montserrat", sans-serif;
   font-size: 0.95rem;
 }
@@ -196,7 +200,7 @@ h1 {
 .button.primary {
   background: var(--umd-red);
   color: #ffffff;
-  border: 2px solid var(--umd-red);
+  border: 1px solid var(--umd-red);
 }
 
 .button.primary:hover {
@@ -207,11 +211,11 @@ h1 {
 .button.ghost {
   background: #ffffff;
   color: var(--umd-red);
-  border: 2px solid var(--umd-red);
+  border: 1px solid var(--umd-red);
 }
 
 .button.ghost:hover {
-  background: rgba(226, 24, 51, 0.06);
+  background: rgba(185, 31, 46, 0.06);
 }
 
 .social-links {
@@ -262,14 +266,15 @@ h1 {
 }
 
 .surface {
-  background: rgba(255, 255, 255, 0.94);
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(31, 42, 68, 0.09);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
   padding: 1.25rem;
 }
 
 .card {
-  border-top: 5px solid var(--umd-red);
+  border-top: 4px solid var(--umd-red);
 }
 
 .card-grid .card:nth-child(even),
@@ -299,13 +304,13 @@ h1 {
 }
 
 .tag-list span {
-  font-size: 0.78rem;
-  font-weight: 800;
-  font-family: "Montserrat", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 400;
+  font-family: "Libertinus Serif", Georgia, serif;
   padding: 0.35rem 0.6rem;
   border-radius: 999px;
-  background: rgba(255, 210, 0, 0.25);
-  border: 1px solid rgba(255, 210, 0, 0.55);
+  background: rgba(203, 166, 71, 0.13);
+  border: 1px solid rgba(203, 166, 71, 0.35);
 }
 
 .updates-grid {
@@ -316,7 +321,7 @@ h1 {
 }
 
 .update {
-  border-left: 6px solid var(--umd-gold);
+  border-left: 4px solid var(--umd-gold);
 }
 
 .update:nth-child(3n + 1) {
@@ -337,14 +342,16 @@ h1 {
 
 .cv-card,
 .contact-card {
-  border-top: 5px solid var(--umd-gold);
+  border-top: 4px solid var(--umd-gold);
 }
 
 details summary {
   cursor: pointer;
   font-family: "Montserrat", sans-serif;
-  font-weight: 900;
-  color: #0b172b;
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 600;
+  color: var(--umd-navy);
 }
 
 details summary::marker {
@@ -364,7 +371,9 @@ summary:focus-visible {
 
 .summary-date {
   color: var(--umd-red);
-  font-weight: 800;
+  font-family: "Libertinus Serif", Georgia, serif;
+  font-size: 1rem;
+  font-weight: 600;
 }
 
 .timeline {
@@ -375,13 +384,14 @@ summary:focus-visible {
 
 .timeline-item {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 140px;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
   align-items: start;
 }
 
-.timeline-item:nth-child(even) {
-  grid-template-columns: 140px minmax(0, 1fr);
+/* Hidden media should not reserve a blank column. */
+.timeline-item:has(.timeline-media:not(.hidden)) {
+  grid-template-columns: minmax(0, 1fr) 140px;
 }
 
 .timeline-item:nth-child(even) .timeline-media {
@@ -444,7 +454,7 @@ summary:focus-visible {
     grid-template-columns: 1fr;
   }
   .timeline-item,
-  .timeline-item:nth-child(even) {
+  .timeline-item:has(.timeline-media:not(.hidden)) {
     grid-template-columns: 1fr;
   }
   .nav {
@@ -457,4 +467,25 @@ summary:focus-visible {
   .cv-preview object {
     height: 720px;
   }
+}
+
+/* Contemporary Research: retain the original rotating card accents. */
+h2 { font-weight: 600; letter-spacing: -0.025em; color: var(--umd-navy); }
+h3 { font-weight: 600; }
+.section-header h2 { margin-bottom: 0; }
+.hero-summary a, .detail-body a, .contact-card a, .cv-card p a {
+  color: var(--umd-red);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.site-header a:focus-visible { outline-color: var(--umd-gold); }
+.social-links a { font-weight: 600; }
+@media (max-width: 600px) {
+  .nav { gap: .35rem; padding: .7rem 1rem; }
+  .nav-links { width: 100%; flex-wrap: nowrap; overflow-x: auto; gap: .9rem; padding: .25rem 0 .45rem; }
+  .nav-links a { white-space: nowrap; }
+  section { padding: 2rem .85rem; }
+  .surface { padding: 1rem; }
+  .hero-summary { font-size: 1.125rem; }
+  .cv-preview object { height: 65vh; }
 }
