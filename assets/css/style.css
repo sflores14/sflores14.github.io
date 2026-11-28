@@ -4,11 +4,10 @@
   --umd-navy: #1f2a44;
   --umd-red-dark: #16233b;
   --umd-gold: #cba647;
-  --umd-sand: #f4f1ec;
   --umd-gray: #637087;
 
   --bg: #ffffff;
-  --bg-muted: var(--umd-sand);
+  --bg-muted: rgba(99, 112, 135, 0.045);
 
   --text: #111827;
   --text-muted: #4b5563;
@@ -254,8 +253,8 @@ h1 {
 
 .muted {
   background: var(--bg-muted);
-  border-top: 1px solid rgba(0, 0, 0, 0.06);
-  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  border-top: 1px solid rgba(31, 42, 68, 0.045);
+  border-bottom: 1px solid rgba(31, 42, 68, 0.045);
 }
 
 .card-grid {
