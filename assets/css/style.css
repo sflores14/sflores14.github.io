@@ -515,3 +515,11 @@ h3 { font-weight: 600; }
   .nav-links { gap: .85rem; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; } }
+
+/* Readability refinements */
+.hero-summary { font-size: 1.12rem; line-height: 1.65; }
+details summary { font-size: 1.12rem; }
+.detail-body { font-size: 1.04rem; }
+.summary-date, .entry-context, .media-meta { font-size: .95rem; }
+.nav-links a { font-size: .92rem; }
+@media (max-width: 600px) { .hero-summary { font-size: 1.05rem; } }
