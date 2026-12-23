@@ -523,3 +523,5 @@ details summary { font-size: 1.12rem; }
 .summary-date, .entry-context, .media-meta { font-size: .95rem; }
 .nav-links a { font-size: .92rem; }
 @media (max-width: 600px) { .hero-summary { font-size: 1.05rem; } }
+
+.entry-context { display: inline-block; padding: .35rem .65rem; border-radius: 6px; background: rgba(203,166,71,.13); border: 1px solid rgba(203,166,71,.35); color: var(--umd-navy); font-weight: 600; margin-top: .85rem; }
